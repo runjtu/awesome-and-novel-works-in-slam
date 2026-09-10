@@ -311,6 +311,14 @@ Follow [[Runsheng Xu](https://github.com/DerrickXuNu)] for more information on V
 
 * **SLAM-Former**: "SLAM-Former: Putting SLAM into One Transformer", *github 2026*. [[Code](https://github.com/Tsinghua-MARS-Lab/SLAM-Former)]
 
+* **Open-Set SGFR**: "Open-Set 3D Scene Graphs for Field Robotics: An Outdoor Case Study", *arxiv 2026*. [[Paper](https://arxiv.org/abs/2609.04607)]
+
+* **Wild-Drive**: "Wild-Drive: Off-Road Scene Captioning and Path Planning via Robust Multi-modal Routing and Efficient Large Language Model", *Github 2026*. [[Paper](https://github.com/wangzihanggg/Wild-Drive)]
+
+* **VLN-SUSA**: "Agent Journey Beyond RGB: Hierarchical Semantic-Spatial Representation Enrichment for Vision-and-Language Navigation", *AAAI 2026*. [[Code](https://github.com/HCI-LMC/VLN-SUSA)]
+
+
+
 
 
 ---
@@ -1052,9 +1060,7 @@ For Newer SLAM:
 * **Boreas-RT** [[Homepage](https://www.boreas.utias.utoronto.ca/)]
 * **DSERT-RoLL** [[Homepage](https://arxiv.org/pdf/2604.03685)]
 * **NSAVP** [[Homepage](https://umautobots.github.io/nsavp)]
-
-
-
+* **OmniHD-Scenes** [[Homepage](https://github.com/TJRadarLab/OmniHD-Scenes)]
 
 For General Place Recognition:
 
@@ -1220,6 +1226,7 @@ Books and Reviews:
 
 * **3DR-AD**: "Learning-based 3D Reconstruction in Autonomous Driving: A Comprehensive Survey", *T-ITS 2025*. [[Paper](https://arxiv.org/pdf/2503.14537)]
 
+* **One year in a forest**: "One year in a forest: Analyzing the challenges of autonomous navigation in subarctic environments", *arxiv 2026*. [[Paper](https://arxiv.org/abs/2608.27628)]
 
 
 
@@ -1493,6 +1500,10 @@ Both experienced and promising software
 * **LT-Gaussian**: "LT-Gaussian: Long-Term Map Update Using 3D Gaussian Splatting for Autonomous Driving", [[Paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11097624)]
 
 * **GS-LTS**: "GS-LTS: 3D Gaussian Splatting-Based Adaptive Modeling for Long-Term Service Robots", [[Paper](https://arxiv.org/abs/2503.17733)]
+
+* **Holistic Fusion**: "Holistic Fusion: Task and Setup-agnostic Robot Localization and State Estimation with Factor Graphs", [[Code](https://github.com/leggedrobotics/holistic_fusion)]
+
+
 
 
 
