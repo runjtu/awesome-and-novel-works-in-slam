@@ -1497,7 +1497,7 @@ Both experienced and promising software
 * **Multi-Mapcher**: "Multi-Mapcher: Loop Closure Detection-Free Heterogeneous LiDAR Multi-Session SLAM Leveraging Outlier-Robust Registration for Autonomous Vehicles", *TIV 2025*. [[Paper](https://arxiv.org/abs/2511.00635)]
 
 
-* **CSMapping**: "CSMapping: Scalable Crowdsourced Semantic Mapping and Topology Inference for Autonomous Driving", *maybe TRO 2026*. [[Paper](https://arxiv.org/abs/2512.03510)]
+* **CSMapping**: "CSMapping: Scalable Crowdsourced Semantic Mapping and Topology Inference for Autonomous Driving", *TRO 2026*. [[Paper](https://arxiv.org/abs/2512.03510)] [[Code](https://github.com/HKUST-Aerial-Robotics/CSMapping)]
 
 * **OKVIS2-X**: "OKVIS2-X: Open Keyframe-based Visual-Inertial SLAM Configurable with Dense Depth or LiDAR, and GNSS", *TRO 2025*. [[Paper](https://github.com/ethz-mrl/OKVIS2-X)]
 
