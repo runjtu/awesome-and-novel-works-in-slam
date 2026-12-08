@@ -13,6 +13,7 @@ For latest Spatial AI related work, please refer to [[SAI-arxiv-daily-Repo](http
 ---
 ## Overview
 
+  - [vggt](#vggt)
   - [3DGSNeRF](#3DGSNeRF)
   - [v2x](#v2x)
   - [Semantic](#semantic)
@@ -31,6 +32,15 @@ For latest Spatial AI related work, please refer to [[SAI-arxiv-daily-Repo](http
   - [WhySDMap](#WhySDMap)
   - [WhyTraversability](#WhyTraversability)
   - [WhyLongTerm](#WhyLongTerm)
+
+
+---
+
+## vggt
+
+
+* **LoopMap**: "Structure-from-Motion by Looping a Feedforward Transformer", *github 2026*.  [[Code](https://github.com/facebookresearch/loopmap)] 
+
 
 ---
 
