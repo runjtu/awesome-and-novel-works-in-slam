@@ -17,8 +17,8 @@ For latest Spatial AI related work, please refer to [[SAI-arxiv-daily-Repo](http
   - [3DGSNeRF](#3DGSNeRF)
   - [v2x](#v2x)
   - [Semantic](#semantic)
-  - [novel](#novel)
-  - [Largemodel](#largemodel)
+  - [brainstorm](#brainstorm)
+  - [vlx](#vlx)
   - [bignames](#bignames)
   - [journals](#journals)
   - [conferences](#conferences)
@@ -39,7 +39,22 @@ For latest Spatial AI related work, please refer to [[SAI-arxiv-daily-Repo](http
 ## vggt
 
 
+
+* **DGGT**: "DGGT: Feedforward 4D Reconstruction of Dynamic Driving Scenes Using Unposed Images", *arxiv 2025*. [[Project](https://xiaomi-research.github.io/dggt/)]
+
+* **VGGT**: "VGGT: Visual Geometry Grounded Transformer", *CVPR 2025*. [[Code](https://github.com/facebookresearch/vggt)]
+
+* **ZipMap-TTT**: "ZipMap: Linear-Time Stateful 3D Reconstruction with Test-Time Training", *arxiv 2026*. [[Paper](https://arxiv.org/pdf/2603.04385v1)]
+  
+* **SLAM-Former**: "SLAM-Former: Putting SLAM into One Transformer", *github 2026*. [[Code](https://github.com/Tsinghua-MARS-Lab/SLAM-Former)]
+
 * **LoopMap**: "Structure-from-Motion by Looping a Feedforward Transformer", *github 2026*.  [[Code](https://github.com/facebookresearch/loopmap)] 
+
+* **LoopViM**: "LoopViM: Looped Visual Memory Transformer", *arxiv 2026*.  [[Project](https://rover-xingyu.github.io/LoopViM/)] 
+
+* **VGGT-Long++**: "VGGT-Long++: Optimize Scale, Align Geometry, and Adapt Online for Globally Consistent Long-Sequence 3D Reconstruction", *arxiv 2026*.  [[Code](https://github.com/ruixu15/vggt-long-plus-plus)] [[Paper](https://arxiv.org/abs/2611.41137)] 
+
+* **pi-cube**: " π³: Permutation-Equivariant Visual Geometry Learning", *ICLR 2026*.  [[Project](https://yyfz.github.io/pi3/)] 
 
 
 ---
@@ -200,13 +215,11 @@ Follow [[Runsheng Xu](https://github.com/DerrickXuNu)] for more information on V
 
 
 ---
-## novel
+## brainstorm
 
 * **Scene-Diffuser**: "Diffusion-based Generation, Optimization, and Planning in 3D Scenes", *CVPR 2023*. [[Project](https://scenediffuser.github.io)]
 
 * **FastMap**: "FastMap: Revisiting Dense and Scalable Structure from Motion", *arxiv 2025*. [[Code](https://github.com/pals-ttic/fastmap)]
-
-* **VGGT**: "VGGT: Visual Geometry Grounded Transformer", *CVPR 2025*. [[Code](https://github.com/facebookresearch/vggt)]
 
 * **ViPE**: "ViPE: Video Pose Engine for 3D Geometric Perception", *arxiv 2025*. [[Paper](https://research.nvidia.com/labs/toronto-ai/vipe/)]
 
@@ -278,8 +291,6 @@ Follow [[Runsheng Xu](https://github.com/DerrickXuNu)] for more information on V
 
 * **COMO**: "COMO: Compact Mapping and Odometry", *ECCV 2024*. [[Code](https://github.com/edexheim/como)]
 
-* **π³**: "π³: Scalable Permutation-Equivariant Visual Geometry Learning", *arxiv 2025*. [[Project](https://yyfz.github.io/pi3/)]
-
 * **MGSfM**: "MGSfM: Multi-Camera Geometry Driven Global Structure-from-Motion", *ICCV 2025*. [[Paper](https://arxiv.org/pdf/2507.03306)]
 
 * **NavigScene**: "NavigScene: Bridging Local Perception and Global Navigation for Beyond-Visual-Range Autonomous Driving", *ACM MM 2025*. [[Paper](https://arxiv.org/pdf/2507.05227)]
@@ -304,8 +315,8 @@ Follow [[Runsheng Xu](https://github.com/DerrickXuNu)] for more information on V
 
 * **SAIL-Recon**: "SAIL-Recon: Large SfM by Augmenting Scene Regression with Localization", *arxiv 2025*. [[Paper](https://arxiv.org/pdf/2508.17972)]
 
-* **DGGT**: "DGGT: Feedforward 4D Reconstruction of Dynamic Driving Scenes Using Unposed Images", *arxiv 2025*. [[Project](https://xiaomi-research.github.io/dggt/)]
 
+  
 * **Fly-DA**: "Flying in Clutter on Monocular RGB by Learning in 3D Radiance Fields with Domain Adaptation", *arxiv 2025*. [[Paper](https://arxiv.org/abs/2512.17349)]
 
 * **D4RT**: "Efficiently Reconstructing Dynamic Scenes One D4RT at a Time", *arxiv 2026*. [[Project](https://d4rt-paper.github.io/)]
@@ -313,13 +324,12 @@ Follow [[Runsheng Xu](https://github.com/DerrickXuNu)] for more information on V
 * **EVolSplat4D**: "EVolSplat4D: Efficient Volume-based Gaussian Splatting for 4D Urban Scene Synthesis", *arxiv 2026*. [[Project](https://xdimlab.github.io/EVolSplat4D/)]
 
 
-* **ZipMap-TTT**: "ZipMap: Linear-Time Stateful 3D Reconstruction with Test-Time Training", *arxiv 2026*. [[Paper](https://arxiv.org/pdf/2603.04385v1)]
 
 * **Utonia**: "Utonia: Toward One Encoder for All Point Clouds", *arxiv 2026*. [[Paper](https://arxiv.org/pdf/2603.03283)] [[Project](https://pointcept.github.io/Utonia/)]
 
 * **ACE-Brain-0**: "ACE-Brain-0: Spatial Intelligence as a Shared Scaffold for Universal Embodiments", *arxiv 2026*. [[Project](https://ace-brain-team.github.io/ACE-Brain-0/)]
 
-* **SLAM-Former**: "SLAM-Former: Putting SLAM into One Transformer", *github 2026*. [[Code](https://github.com/Tsinghua-MARS-Lab/SLAM-Former)]
+
 
 * **Open-Set SGFR**: "Open-Set 3D Scene Graphs for Field Robotics: An Outdoor Case Study", *arxiv 2026*. [[Paper](https://arxiv.org/abs/2609.04607)]
 
@@ -332,7 +342,7 @@ Follow [[Runsheng Xu](https://github.com/DerrickXuNu)] for more information on V
 
 
 ---
-## largemodel
+## vlx
 
 * **DriveLikeAHuman**: "Rethinking Autonomous Driving with Large Language Models", *CVPR, 2023*. [[Code](https://github.com/PJLab-ADG/DriveLikeAHuman)]
 
